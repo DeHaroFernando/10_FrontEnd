@@ -1,0 +1,157 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Ejercicios</title>
+    <link rel="stylesheet" href="css/miEstilo.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>FitStart</h1>
+
+        <nav>
+            <ul>
+                <li>
+                    <a href="index.html">INICIO</a>
+                    <a href="ejercicios.html">EJERCICIOS</a>
+                    <a href="progreso.html">PROGRESO</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="ejercicios-contenedor">
+
+        <section class="ejercicios-layout">
+
+            <div class="lista-ejercicios">
+                <h2>Ejercicios</h2>
+                <p class="subtitulo">
+                    Selecciona el ejercicio ideal para ti
+                </p>
+
+                <div id="resultados" class="tarjetas-ejercicios">
+
+                    <article class="tarjeta-ejercicio"
+                        data-musculo="pecho"
+                        data-nivel="principiante">
+                        <div class="ejercicio">01</div>
+                        <div>
+                            <h3>Flexiones</h3>
+                            <p>Pecho, triceps y hombros.</p>
+                            <span class="nivel">Principiante</span>
+                        </div>
+                    </article>
+
+                    <article class="tarjeta-ejercicio"
+                        data-musculo="piernas"
+                        data-nivel="principiante">
+                        <div class="ejercicio">02</div>
+                        <div>
+                            <h3>Sentadillas</h3>
+                            <p>Cuádriceps y glúteos.</p>
+                            <span class="nivel">Principiante</span>
+                        </div>
+                    </article>
+
+                    <article class="tarjeta-ejercicio"
+                        data-musculo="espalda"
+                        data-nivel="intermedio">
+                        <div class="ejercicio">03</div>
+                        <div>
+                            <h3>Remo con mancuerna</h3>
+                            <p>Espalda y bíceps.</p>
+                            <span class="nivel">Intermedio</span>
+                        </div>
+                    </article>
+
+                    <article class="tarjeta-ejercicio"
+                        data-musculo="hombros"
+                        data-nivel="intermedio">
+                        <div class="ejercicio">04</div>
+                        <div>
+                            <h3>Press de hombros</h3>
+                            <p>Hombros y tríceps.</p>
+                            <span class="nivel">Intermedio</span>
+                        </div>
+                    </article>
+
+                    <article class="tarjeta-ejercicio"
+                        data-musculo="pecho"
+                        data-nivel="avanzado">
+                        <div class="ejercicio">05</div>
+                        <div>
+                            <h3>Flexiones explosivas</h3>
+                            <p>Pecho, hombros y tríceps.</p>
+                            <span class="nivel">Avanzado</span>
+                        </div>
+                    </article>
+
+                    <article class="tarjeta-ejercicio"
+                        data-musculo="piernas"
+                        data-nivel="avanzado">
+                        <div class="ejercicio">06</div>
+                        <div>
+                            <h3>Sentadilla con salto</h3>
+                            <p>Piernas y glúteos.</p>
+                            <span class="nivel">Avanzado</span>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+
+            <aside class="filtros">
+                <h2>Filtrar ejercicios</h2>
+                <p>Personaliza tu búsqueda.</p>
+
+                <label for="musculo">Músculo a trabajar</label>
+                <select id="musculo">
+                    <option value="todos">Todos los músculos</option>
+                    <option value="pecho">Pecho</option>
+                    <option value="espalda">Espalda</option>
+                    <option value="piernas">Piernas</option>
+                    <option value="hombros">Hombros</option>
+                </select>
+
+                <label>Nivel de dificultad</label>
+                <div class="niveles">
+                    <button type="btbn" class="boton-nivel activo"
+                        data-nivel="todos">Todos</button>
+                    <button type="btn" class="boton-nivel"
+                        data-nivel="principiante">Principiante</button>
+                    <button type="btn" class="boton-nivel"
+                        data-nivel="intermedio">Intermedio</button>
+                    <button type="btn" class="boton-nivel"
+                        data-nivel="avanzado">Avanzado</button>
+                </div>
+
+                <button type="btn" id="aplicar-filtros"
+                    class="boton-aplicar">
+                    Consultar ejercicios
+                </button>
+
+                <button type="btn" id="limpiar-filtros"
+                    class="boton-limpiar">
+                    Limpiar filtros
+                </button>
+            </aside>
+
+        </section>
+
+    </main>
+    
+     <footer>
+    <p>&copy; De Haro Vargas Fernando Axel - LEVN402 
+        <br>
+        Aplicaciones web
+        </p>
+      </footer>
+
+</body>
+</html>

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panel de administración</title>
+    <link rel="stylesheet" href="css/miEstilo.css">
+</head>
+<body>
+
+    <header>
+        <h1>FitStart</h1>
+
+        <nav>
+            <a href="index.html">INICIO</a>
+            <a href="ejercicios.html">EJERCICIOS</a>
+            <a href="progreso.html">PROGRESO</a>
+        </nav>
+    </header>
+
+    <main class="contenedor">
+
+        <h2>Panel de administración</h2>
+
+        <p>Bienvenido, administrador</p>
+
+        <section>
+            <h3>Administración de usuarios</h3>
+            <p>Consulta los usuarios registrados en FitStart.</p>
+
+            <button id="consultarUsuarios">Consultar usuarios</button>
+
+            <div id="listaUsuarios"></div>
+        </section>
+
+        <section>
+            <h3>Administración de ejercicios</h3>
+            <p>Gestiona los ejercicios disponibles en la plataforma.</p>
+            <button>Administrar ejercicios</button>
+        </section>
+
+        <section>
+            <h3>Administración de la plataforma</h3>
+            <p>Consulta y administra la información general de FitStart.</p>
+        </section>
+
+    </main>
+
+    <script src="js/usuarios.js"></script>
+
+</body>
+</html>

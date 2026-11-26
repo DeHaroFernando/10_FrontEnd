@@ -26,9 +26,9 @@
         <h1>Crea tu usuario</h1>
         <p>Crea tu cuenta para poder iniciar con nosotros</p>
 
-        <form>
-            <label for="nombre">Nombre completto</label>
-            <input type="text" id="usuario" placeholder="Tu nombre" required>
+        <form id="formRegistro">
+            <label for="nombre">Nombre completo</label>
+            <input type="text" id="nombre" placeholder="Tu nombre" required>
 
             <label for="correo">Correo electrónico</label>
             <input type="email" id="correo" placeholder="Tu correo electrónico" required>
@@ -39,8 +39,18 @@
             <label for="confirmar">Confirmar contraseña</label>
             <input type="password" id="confirmar" placeholder="Repite tu contraseña" required>
 
+            <label for="rol">Tipo de usuario</label>
+
+            <select id="rol" required>
+                <option value="usuario">Usuario</option>
+                <option value="admin">Administrador</option>
+            </select>
+
             <button type="submit">Crear cuenta</button>
         </form>
+
+        <script src="js/usuarios.js"></script>
+        
     </div>
 
      <footer>
